@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+groq
+python-dotenv
+pydantic
+sqlalchemy
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
